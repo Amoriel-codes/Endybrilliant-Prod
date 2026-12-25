@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us | Endybrilliant Clean LTD</title>
+    <meta name="author" content="Endybrilliant Clean LTD" />
+    <meta
+      name="description"
+      content="Thoughtful professional laundry and garment care from Endybrilliant Clean LTD in Festac Town, Lagos."
+    />
+    <meta property="og:title" content="About Us | Endybrilliant Clean LTD" />
+    <meta
+      property="og:description"
+      content="Thoughtful professional laundry and garment care from Endybrilliant Clean LTD in Festac Town, Lagos."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Racing+Sans+One&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-container flex h-full items-center justify-between gap-6">
+        <a aria-label="Endybrilliant Clean LTD home" href="index.html"
+          ><img
+            class="wordmark"
+            src="assets/images/endybrilliant-logo.png"
+            alt="Endybrilliant Clean LTD"
+            width="481"
+            height="376"
+        /></a>
+        <nav class="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+          <a class="nav-link" data-active="false" href="index.html">Home</a
+          ><a
+            class="nav-link active"
+            data-active="true"
+            href="about.html"
+            data-status="active"
+            aria-current="page"
+            >About Us</a
+          ><a class="nav-link" data-active="false" href="services.html">Our Services</a
+          ><a class="nav-link" data-active="false" href="how-it-works.html">How It Works</a
+          ><a class="nav-link" data-active="false" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=6.469866%2C3.289503&amp;travelmode=driving"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 h-12 rounded-md px-6 hidden sm:inline-flex"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-navigation"
+              aria-hidden="true"
+            >
+              <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+            </svg>
+            Get Directions</a
+          ><button
+            id="menu-toggle"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 lg:hidden"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-menu icon-open"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path></svg
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              class="icon-close"
+              style="display: none"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav
+        id="mobile-menu"
+        hidden
+        aria-label="Mobile navigation"
+        class="absolute left-0 right-0 border-b bg-card px-5 py-5 shadow-sm lg:hidden"
+      >
+        <a class="block py-3 text-sm" href="index.html">Home</a
+        ><a class="block py-3 text-sm" href="about.html">About Us</a
+        ><a class="block py-3 text-sm" href="services.html">Our Services</a
+        ><a class="block py-3 text-sm" href="how-it-works.html">How It Works</a
+        ><a class="block py-3 text-sm" href="contact.html">Contact</a
+        ><a
+          href="https://www.google.com/maps/dir/?api=1&amp;destination=6.469866%2C3.289503&amp;travelmode=driving"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 h-9 px-4 py-2 mt-3 w-full"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-navigation"
+            aria-hidden="true"
+          >
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          Get Directions</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="page-intro">
+        <div class="site-container">
+          <p class="eyebrow">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-sparkles size-3"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+              ></path>
+              <path d="M20 2v4"></path>
+              <path d="M22 4h-4"></path>
+              <circle cx="4" cy="20" r="2"></circle></svg
+            >Meet Endybrilliant Clean LTD
+          </p>
+          <h1>Care in every detail.</h1>
+          <p class="section-copy max-w-xl">
+            Clean clothes are just the beginning. We’re here to make your everyday a little easier, with
+            thoughtful care for the things you wear.
+          </p>
+        </div>
+      </section>
+      <section class="section bg-secondary">
+        <div class="site-container grid items-center gap-12 md:grid-cols-2">
+          <img
+            src="assets/images/laundry-shirts.jpg"
+            alt="Endybrilliant Clean LTD attendant arranging freshly pressed shirts on a rail"
+            class="about-image"
+            loading="lazy"
+          />
+          <div>
+            <p class="eyebrow">Care beyond the clothes</p>
+            <h2 class="section-title">More Than Just Clean Clothes. It’s About Peace of Mind.</h2>
+            <p class="section-copy mt-6">
+              At Endybrilliant Clean LTD, we understand that your time matters and your clothes deserve the
+              best care. We are committed to making laundry easier through professional cleaning services,
+              careful garment handling, and a convenient customer experience.
+            </p>
+            <div class="my-6 flex flex-wrap gap-5 text-xs font-medium">
+              <span class="flex items-center gap-2"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check size-4 text-primary"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5"></path></svg
+                >Careful garment handling</span
+              ><span class="flex items-center gap-2"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check size-4 text-primary"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5"></path></svg
+                >A personal touch</span
+              >
+            </div>
+            <a
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 h-12 rounded-md px-6"
+              href="services.html"
+              >Discover Our Services
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-up-right"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="benefits">
+        <div class="site-container grid grid-cols-2 gap-y-7 md:grid-cols-4">
+          <div class="benefit">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-shirt"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"
+              ></path>
+            </svg>
+            <div>
+              <h3>Professional Laundry Care</h3>
+              <p>Careful attention. Expert garment care.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-clock3 lucide-clock-3"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6h4"></path>
+            </svg>
+            <div>
+              <h3>Convenient Service</h3>
+              <p>Less laundry. More time for you.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-sparkles"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+              ></path>
+              <path d="M20 2v4"></path>
+              <path d="M22 4h-4"></path>
+              <circle cx="4" cy="20" r="2"></circle>
+            </svg>
+            <div>
+              <h3>Freshness You Can Trust</h3>
+              <p>Fresh, clean, and beautifully cared for.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-truck"
+              aria-hidden="true"
+            >
+              <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+              <path d="M15 18H9"></path>
+              <path
+                d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"
+              ></path>
+              <circle cx="17" cy="18" r="2"></circle>
+              <circle cx="7" cy="18" r="2"></circle>
+            </svg>
+            <div>
+              <h3>Reliable Delivery</h3>
+              <p>Laundry care around your everyday.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div
+          class="site-container flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center"
+        >
+          <div>
+            <h2>
+              Ready for a Fresher<br class="hidden sm:block" />
+              Laundry Experience?
+            </h2>
+            <p class="mt-4">
+              Let us take laundry off your hands. Visit our shop or chat with us and enjoy the convenience of
+              professional laundry care.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=6.469866%2C3.289503&amp;travelmode=driving"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-card text-primary shadow-sm hover:bg-secondary h-12 rounded-md px-6"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-navigation"
+                aria-hidden="true"
+              >
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              Get Directions</a
+            ><a
+              href="https://wa.me/2348061270580?text=Hello%20Endybrilliant%20Clean%20LTD%2C%20I%E2%80%99d%20like%20to%20enquire%20about%20laundry%20services."
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat on WhatsApp"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10 h-12 rounded-md px-6"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-message-circle"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+                ></path></svg
+              >Chat With Us on WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-container">
+        <div class="grid gap-8 pb-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+          <div>
+            <a aria-label="Endybrilliant Clean LTD home" href="index.html"
+              ><img
+                class="wordmark"
+                src="assets/images/endybrilliant-logo.png"
+                alt="Endybrilliant Clean LTD"
+                width="481"
+                height="376"
+            /></a>
+            <p class="mt-5 max-w-60 text-xs leading-7 text-muted-foreground">
+              Professional care for your clothes.<br />A little more freshness for your everyday.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-sans text-sm font-semibold">Quick links</h3>
+            <a class="footer-link" href="index.html">Home</a
+            ><a class="footer-link active" href="about.html" data-status="active" aria-current="page"
+              >About Us</a
+            ><a class="footer-link" href="services.html">Our Services</a
+            ><a class="footer-link" href="how-it-works.html">How It Works</a
+            ><a class="footer-link" href="contact.html">Contact</a>
+          </div>
+          <div>
+            <h3 class="font-sans text-sm font-semibold">Our services</h3>
+            <a class="footer-link" href="services.html">Wash &amp; Fold</a
+            ><a class="footer-link" href="services.html">Dry Cleaning</a
+            ><a class="footer-link" href="services.html">Ironing &amp; Pressing</a
+            ><a class="footer-link" href="services.html">Bedding &amp; Duvet Cleaning</a
+            ><a class="footer-link" href="services.html">Corporate Laundry</a
+            ><a class="footer-link" href="services.html">Special Garment Care</a>
+          </div>
+          <div>
+            <h3 class="font-sans text-sm font-semibold">Come say hello</h3>
+            <p class="footer-link leading-6">
+              312 Road D Close House 4, Festac Town, Amuwo Odofin, Lagos, Nigeria.
+            </p>
+            <a class="footer-link" href="tel:+234 8061270580">+234 8061270580</a
+            ><a href="mailto:enduranceoriahi@gmail.com" class="footer-link">enduranceoriahi@gmail.com</a>
+          </div>
+        </div>
+        <div class="flex flex-wrap justify-between gap-3 border-t py-5 text-[10px] text-muted-foreground">
+          <span>© 2026 Endybrilliant Clean LTD. All rights reserved.</span
+          ><span>Professional Care. Fresh Results. Every Time.</span>
+        </div>
+      </div>
+    </footer>
+    <a
+      href="https://wa.me/2348061270580?text=Hello%20Endybrilliant%20Clean%20LTD%2C%20I%E2%80%99d%20like%20to%20enquire%20about%20laundry%20services."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-success text-success-foreground hover:bg-success/90 h-9 w-9 whatsapp-float rounded-full"
+      ><svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="lucide lucide-message-circle size-6"
+        aria-hidden="true"
+      >
+        <path
+          d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+        ></path></svg
+    ></a>
+    <div class="mobile-booking">
+      <a
+        href="https://www.google.com/maps/dir/?api=1&amp;destination=6.469866%2C3.289503&amp;travelmode=driving"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 h-9 px-4 py-2 w-full"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-navigation"
+          aria-hidden="true"
+        >
+          <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+        </svg>
+        Get Directions</a
+      >
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
